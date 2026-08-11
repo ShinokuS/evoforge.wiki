@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Glossary.md)
+
 # Glossary
 
 This page defines project-specific terms as they are used in EvoForge documentation.

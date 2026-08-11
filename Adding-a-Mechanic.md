@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Adding-a-Mechanic.md)
+
 # Adding a Mechanic
 
 A new mechanic is a new authoritative behavior/state domain, not merely a new content value. This guide explains how to introduce one without expanding central classes into universal state containers.

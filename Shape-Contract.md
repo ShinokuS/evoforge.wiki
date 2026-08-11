@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Shape-Contract.md)
+
 # Shape Contract
 
 `Shape` is the local declarative geometry contract used by structural Navigation. It describes how one terrain geometry contributes possible transitions around its anchor without querying the world or knowing its neighbors.

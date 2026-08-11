@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Time-and-Scheduler.md)
+
 # Time and Scheduler
 
 EvoForge avoids a mandatory `update(dt)` call on every object. Simulation time and activation are handled by explicit scheduling infrastructure so inactive entities do not consume CPU simply because they exist.

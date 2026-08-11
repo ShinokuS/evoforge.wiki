@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-World-Model.md)
+
 # World Model
 
 The EvoForge World is not a universal container that directly owns every mechanic. It is a composition root for authoritative subsystem owners and narrow read boundaries.

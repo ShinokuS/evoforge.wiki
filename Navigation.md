@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Navigation.md)
+
 # Navigation
 
 Navigation exposes structural adjacency of world positions. It answers one question:

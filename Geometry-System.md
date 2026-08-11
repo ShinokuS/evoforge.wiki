@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Geometry-System.md)
+
 # Geometry System
 
 Geometry is a mechanic layered over terrain presence. It owns local shape overrides and exposes the `Shape` that represents terrain geometry at a coordinate.

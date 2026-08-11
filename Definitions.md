@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Definitions.md)
+
 # Definitions
 
 EvoForge separates immutable content description from mutable runtime state. Definitions answer what a content type *is configured to be*; systems own what individual runtime instances *currently are doing or storing*.

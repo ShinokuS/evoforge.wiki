@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Architecture-Principles.md)
+
 # Architecture Principles
 
 This page explains the rules that constrain EvoForge architecture. These are more important than any particular class layout because implementations can be replaced while ownership and semantic boundaries should survive.

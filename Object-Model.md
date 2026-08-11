@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Object-Model.md)
+
 # Object Model
 
 EvoForge uses real domain objects with stable runtime identity, but deliberately keeps mutable mechanics out of a universal `WorldObject` state bag.

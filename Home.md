@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Home.md)
+
 # EvoForge Wiki
 
 EvoForge is a deterministic emergent-simulation project built on Java 21. The authoritative simulation lives in the pure-Java `simulation` module; libGDX is used only by presentation and launcher layers.

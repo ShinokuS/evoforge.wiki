@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Roadmap-and-Deferred-Decisions.md)
+
 # Roadmap and Deferred Decisions
 
 EvoForge intentionally separates completed architectural foundations from decisions that should wait for a real consumer. A deferred item is not an invitation to design speculative infrastructure early.

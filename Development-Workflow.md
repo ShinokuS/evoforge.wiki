@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Development-Workflow.md)
+
 # Development Workflow
 
 EvoForge development is intentionally incremental. Architectural work is split into small semantic changes that can be reviewed, tested, and reverted independently.

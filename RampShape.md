@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-RampShape.md)
+
 # RampShape
 
 `RampShape` is the first production Shape that creates ordinary structural Navigation edges with a Z change. It represents a solid terrain cell whose supported surface connects lower and higher neighboring positions along one cardinal axis.

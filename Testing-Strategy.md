@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Testing-Strategy.md)
+
 # Testing Strategy
 
 EvoForge treats tests as executable architecture. A subsystem is not complete merely because example scenarios work; tests should also encode the laws that prevent future mechanics from silently violating established boundaries.

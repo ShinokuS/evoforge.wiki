@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Transition-Algebra.md)
+
 # Transition Algebra
 
 EvoForge structural Navigation is built around a small bit-mask algebra. Shapes do not directly return a final set of moves. Instead they contribute facts that are composed generically.

@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Project-Structure.md)
+
 # Project Structure
 
 EvoForge is a multi-module Gradle project. The module boundary is architectural: authoritative simulation code must remain independent of libGDX so it can run headlessly in tests and later in tools, servers, or deterministic scenario runners.

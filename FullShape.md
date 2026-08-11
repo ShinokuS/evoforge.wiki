@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-FullShape.md)
+
 # FullShape
 
 `FullShape` is the default geometry for present terrain. It represents a solid terrain cell with one supported standing position directly above the terrain anchor.

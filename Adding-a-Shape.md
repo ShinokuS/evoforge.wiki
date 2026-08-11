@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Adding-a-Shape.md)
+
 # Adding a Shape
 
 This guide describes how to add a new terrain geometry implementation without coupling Navigation to the new type.

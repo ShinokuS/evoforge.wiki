@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Spatial-System.md)
+
 # Spatial System
 
 The spatial subsystem owns positions of `WorldObject` instances. It does not own terrain, geometry, or every possible coordinate-indexed mechanic.

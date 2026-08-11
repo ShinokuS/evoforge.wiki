@@ -1,3 +1,5 @@
+> **Language:** **English** · [Русский](RU-Landscape-and-Terrain.md)
+
 # Landscape and Terrain
 
 Landscape represents environmental content addressed by world coordinates. Terrain is the currently implemented base landscape owner.
